@@ -1,5 +1,3 @@
-# Informações Técnicas
-
 ## Tecnologias Utilizadas
 ### Back end
 * O back end da aplicação consistirá numa API Rest em C# utilizando .Net 8
