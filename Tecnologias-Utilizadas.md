@@ -1,5 +1,3 @@
-## Tecnologias Utilizadas
-
 ### Back-end
 A aplicação possui uma API REST desenvolvida em **C# com .NET 8**, estruturada com foco em escalabilidade, manutenibilidade e boas práticas de engenharia de software.
 
